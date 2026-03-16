@@ -52,3 +52,10 @@ Los datos se cargan desde JSON en `src/main/resources/data/`:
 - `dto/`: objetos de request/response.
 - `model/`: entidades de dominio.
 - `exception/`: excepciones y manejo global (`@ControllerAdvice`).
+
+## Base de datos BTG
+
+Consultas SQL sobre la base de datos **BTG** (esquema independiente: cliente, producto, sucursal, inscripcion, disponibilidad, visitan):
+
+- **Documentación y consulta:** [docs/sql/CONSULTAS_BTG.md](docs/sql/CONSULTAS_BTG.md) — enunciado, esquema y SQL para *clientes con algún producto inscrito disponible solo en sucursales que visitan*.
+- **Script ejecutable:** [docs/sql/clientes_producto_solo_sucursales_visitan.sql](docs/sql/clientes_producto_solo_sucursales_visitan.sql).
