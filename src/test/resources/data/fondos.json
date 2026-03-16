@@ -1,0 +1,6 @@
+[
+  {"id": 1, "nombre": "FPV_BTG_PACTUAL_RECAUDADORA", "montoMinimoVinculacion": 75000, "categoria": "FPV"},
+  {"id": 2, "nombre": "FPV_BTG_PACTUAL_ECOPETROL", "montoMinimoVinculacion": 125000, "categoria": "FPV"},
+  {"id": 3, "nombre": "DEUDAPRIVADA", "montoMinimoVinculacion": 50000, "categoria": "FIC"},
+  {"id": 4, "nombre": "FONDO_MONTO_ALTO", "montoMinimoVinculacion": 999999, "categoria": "FIC"}
+]

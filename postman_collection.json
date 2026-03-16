@@ -1,0 +1,80 @@
+{
+  "info": {
+    "name": "Plataforma Fondos BTG Pactual",
+    "description": "Colección para probar los endpoints de la API de fondos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" },
+    { "key": "clienteId", "value": "1" }
+  ],
+  "item": [
+    {
+      "name": "Fondos",
+      "item": [
+        {
+          "name": "Listar fondos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/fondos"
+          }
+        },
+        {
+          "name": "Obtener fondo por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/fondos/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Suscripciones",
+      "item": [
+        {
+          "name": "Suscribirse a un fondo",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"clienteId\": 1,\n  \"fondoId\": 1,\n  \"preferenciaNotificacion\": \"EMAIL\"\n}"
+            },
+            "url": "{{baseUrl}}/api/suscripciones"
+          }
+        },
+        {
+          "name": "Cancelar suscripción",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"clienteId\": 1,\n  \"transaccionId\": \"<id_transaccion_apertura>\"\n}"
+            },
+            "url": "{{baseUrl}}/api/suscripciones/cancelar"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Historial",
+      "item": [
+        {
+          "name": "Historial de transacciones del cliente",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/clientes/{{clienteId}}/transacciones"
+          }
+        }
+      ]
+    }
+  ]
+}

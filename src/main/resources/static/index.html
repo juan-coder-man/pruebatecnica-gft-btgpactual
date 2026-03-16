@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma Fondos BTG Pactual - API</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: system-ui, sans-serif; margin: 0; padding: 2rem; max-width: 720px; line-height: 1.5; color: #1a1a1a; }
+        h1 { font-size: 1.5rem; font-weight: 600; margin-bottom: 0.5rem; }
+        p { margin: 0 0 1rem; color: #444; }
+        a { color: #0066cc; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        section { margin-top: 2rem; }
+        section h2 { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.75rem; }
+        ul { margin: 0; padding-left: 1.25rem; }
+        li { margin-bottom: 0.5rem; }
+        code { background: #f0f0f0; padding: 0.15em 0.4em; border-radius: 4px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <h1>Plataforma Fondos BTG Pactual - API</h1>
+    <p>Backend para gestión de fondos de inversión: suscripción, cancelación e historial de transacciones.</p>
+
+    <section>
+        <h2>Documentación</h2>
+        <ul>
+            <li><a href="/swagger-ui.html" target="_blank">Swagger UI</a> – Documentación interactiva y pruebas de endpoints</li>
+            <li><a href="/api-docs" target="_blank">OpenAPI (JSON)</a> – Especificación OpenAPI 3</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Endpoints principales</h2>
+        <ul>
+            <li><strong>GET</strong> <code>/api/fondos</code> – Listar fondos disponibles</li>
+            <li><strong>GET</strong> <code>/api/fondos/{id}</code> – Obtener fondo por ID</li>
+            <li><strong>POST</strong> <code>/api/suscripciones</code> – Suscribirse a un fondo (apertura)</li>
+            <li><strong>POST</strong> <code>/api/suscripciones/cancelar</code> – Cancelar suscripción</li>
+            <li><strong>GET</strong> <code>/api/clientes/{clienteId}/transacciones</code> – Historial de transacciones del cliente</li>
+        </ul>
+    </section>
+
+    <section>
+        <p>Base URL: <code>http://localhost:8080</code></p>
+    </section>
+</body>
+</html>

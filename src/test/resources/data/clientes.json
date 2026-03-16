@@ -1,0 +1,3 @@
+[
+  {"id": 1, "nombre": "Cliente Test", "saldo": 500000, "preferenciaNotificacion": "EMAIL", "email": "test@test.com", "telefono": "+573000000000"}
+]
